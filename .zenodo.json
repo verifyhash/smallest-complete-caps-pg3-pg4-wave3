@@ -1,0 +1,31 @@
+{
+  "title": "New Upper Bounds on Smallest Complete Caps in PG(4, 31) and PG(3, q) (q = 73, 103, 107)",
+  "upload_type": "software",
+  "description": "Four explicit, exhaustively verified complete caps in PG(4, 31) and PG(3, q) for q in {73, 103, 107} establishing new upper bounds t_2(4, 31) <= 694 (-1), t_2(3, 73) <= 281 (-1), t_2(3, 103) <= 417 (-5), t_2(3, 107) <= 435 (-2), tightening four published BDKMP (arXiv:1610.09656) records and yielding lower-density quasi-perfect linear codes with minimum distance d = 4 and covering radius r = 2.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "finite geometry",
+    "complete caps",
+    "projective spaces",
+    "Galois geometry",
+    "quasi-perfect linear codes",
+    "covering radius",
+    "covering density",
+    "combinatorics"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/smallest-complete-caps-pg3-pg4-wave3/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

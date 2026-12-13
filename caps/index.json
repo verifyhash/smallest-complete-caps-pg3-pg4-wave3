@@ -1,0 +1,105 @@
+{
+  "schema": "verifyhash.complete_caps.v1",
+  "records": [
+    {
+      "id": "pg4_q31",
+      "N": 4,
+      "q": 31,
+      "space_points": 954305,
+      "size": 694,
+      "prior_record": 695,
+      "delta": -1,
+      "prior_source": "BDKMP 2016 Table 4 (arXiv:1610.09656)",
+      "file": "caps/pg4_q31_k694.txt",
+      "sha256": "20b836f41df27891afd1c61ffdc96972a1579b7d7c5f45242f452c249d3046c3",
+      "code_params": "[694, 689, 4]_31",
+      "covering_radius": 2,
+      "prior_covering_density": 7.582109,
+      "covering_density": 7.560291,
+      "min_secant_mult": 1,
+      "max_secant_mult": 23,
+      "mean_secant_mult": 7.565066,
+      "weight4_indices": [
+        0,
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "pg3_q73",
+      "N": 3,
+      "q": 73,
+      "space_points": 394420,
+      "size": 281,
+      "prior_record": 282,
+      "delta": -1,
+      "prior_source": "BDKMP 2016 Table 2 (arXiv:1610.09656)",
+      "file": "caps/pg3_q73_k281.txt",
+      "sha256": "a33d7514571655f64c29bdcc54a861ce18680c7b8bbe6c860867014703912574",
+      "code_params": "[281, 277, 4]_73",
+      "covering_radius": 2,
+      "prior_covering_density": 7.233391,
+      "covering_density": 7.182092,
+      "min_secant_mult": 1,
+      "max_secant_mult": 20,
+      "mean_secant_mult": 7.1865,
+      "weight4_indices": [
+        0,
+        5,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "pg3_q103",
+      "N": 3,
+      "q": 103,
+      "space_points": 1103440,
+      "size": 417,
+      "prior_record": 422,
+      "delta": -5,
+      "prior_source": "BDKMP 2016 Table 2 (arXiv:1610.09656)",
+      "file": "caps/pg3_q103_k417.txt",
+      "sha256": "e8144d33053af28f5903d2cf047592ec58c9a34137b836019f79ef443f9c56df",
+      "code_params": "[417, 413, 4]_103",
+      "covering_radius": 2,
+      "prior_covering_density": 8.21176,
+      "covering_density": 8.018097,
+      "min_secant_mult": 1,
+      "max_secant_mult": 23,
+      "mean_secant_mult": 8.02075,
+      "weight4_indices": [
+        0,
+        7,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "pg3_q107",
+      "N": 3,
+      "q": 107,
+      "space_points": 1236600,
+      "size": 435,
+      "prior_record": 437,
+      "delta": -2,
+      "prior_source": "BDKMP 2016 Table 2 (arXiv:1610.09656)",
+      "file": "caps/pg3_q107_k435.txt",
+      "sha256": "d158478b3f89d05aec38bed376ee737e0b6c5fd91518b4252fcbb2c703169d53",
+      "code_params": "[435, 431, 4]_107",
+      "covering_radius": 2,
+      "prior_covering_density": 8.166451,
+      "covering_density": 8.091788,
+      "min_secant_mult": 1,
+      "max_secant_mult": 23,
+      "mean_secant_mult": 8.094284,
+      "weight4_indices": [
+        0,
+        3,
+        1,
+        2
+      ]
+    }
+  ]
+}
